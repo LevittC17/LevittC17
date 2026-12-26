@@ -1,109 +1,110 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=David%20Karanja&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Engineer%20%E2%80%94%20Nairobi%2C%20Kenya%20%F0%9F%87%B0%F0%9F%87%AA&descAlignY=58&descAlign=50&descSize=18" width="100%"/>
+<!--
+  LevittC17 profile README
+  Dark terminal palette with one electric violet accent.
+-->
 
-<p align="center">
-  <a href="https://linkedin.com/in/levittlee">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:karanjadavid614@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/levittc17">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=levittc17&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
+<div align="center">
 
-<br/>
+# DAVID KARANJA
 
-## &nbsp;👨‍💻 About Me
+<code>NAIROBI, KENYA</code> &nbsp;·&nbsp; <code>SOFTWARE ENGINEER</code> &nbsp;·&nbsp; <code>BUILDING DAILY</code>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<br>
 
-🏗️ &nbsp;**Currently Building**
-> Fambanasi — Kenya's Destination Management Platform
+<a href="https://github.com/LevittC17">
+  <img src="https://komarev.com/ghpvc/?username=levittc17&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS" alt="Profile views">
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/david-karanja-205813167/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
-🌱 &nbsp;**Currently Learning**
-> Elixir &nbsp;·&nbsp; Erlang (Let It Crash Philosophy)
+</div>
 
-🤝 &nbsp;**Open to Collaborate On**
-> Health &nbsp;·&nbsp; Travel &nbsp;·&nbsp; Agriculture &nbsp;·&nbsp; Logistics
+---
 
-</td>
-<td width="50%" valign="top">
+### `~/about`
 
-📍 &nbsp;**Based In**
-> Nairobi, Kenya 🇰🇪
+> I build software for practical problems and keep learning by shipping.
+> Currently working on **Fambanasi**, a destination management platform for Kenya.
 
-🐧 &nbsp;**Daily Setup**
-> Arch Linux &nbsp;+&nbsp; Neovim
+| NOW | NOTES |
+|:---|:---|
+| **Building** | Fambanasi · Kenya's destination management platform |
+| **Learning** | Elixir · Erlang · the “let it crash” philosophy |
+| **Open to** | Health · travel · agriculture · logistics |
+| **Based in** | Nairobi, Kenya 🇰🇪 |
+| **Daily setup** | Arch Linux · Neovim |
 
-💬 &nbsp;**Motto**
-> *"Consistency over intensity. Build daily."*
+<div align="center">
+  <sub><code>CONSISTENCY OVER INTENSITY. BUILD DAILY.</code></sub>
+</div>
 
-</td>
-</tr>
-</table>
+---
 
-<br/>
-
-## &nbsp;🛠️ Stack
+### `~/toolkit`
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white)
+![Go](https://img.shields.io/badge/Go-111111?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![Elixir](https://img.shields.io/badge/Elixir-111111?style=flat-square&logo=elixir&logoColor=white)
 
 **Backend**
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-111111?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**Data & Messaging**
+**Data & messaging**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-111111?style=flat-square&logo=elasticsearch&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-111111?style=flat-square&logo=apachekafka&logoColor=white)
 
-**Infrastructure & Tooling**
+**Infrastructure & tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-111111?style=flat-square&logo=googlecloud&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-111111?style=flat-square&logo=archlinux&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-111111?style=flat-square&logo=neovim&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-111111?style=flat-square&logo=postman&logoColor=white)
 
-<br/>
+---
 
-## &nbsp;📊 GitHub Stats
+### `~/activity`
 
 <div align="center">
-
-  <!-- ⚠️ Replace YOUR-VERCEL-URL below with your own deployed instance URL -->
-  <!-- Setup guide: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own -->
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=LevittC17&rank_icon=github&include_all_commits=true&theme=github_dark)](https://github-stats-extended.vercel.app/api?username=LevittC17&rank_icon=github&include_all_commits=true&theme=github_dark)
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=LevittC17&rank_icon=github&include_all_commits=true&theme=github_dark" alt="GitHub stats">
   &nbsp;
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=LevittC17&layout=donut-vertical&langs_count=5&theme=date_night)](https://github-stats-extended.vercel.app/api/top-langs?username=LevittC17&layout=donut-vertical&langs_count=5&theme=date_night)
-
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=LevittC17&layout=donut-vertical&langs_count=6&theme=date_night" alt="Top languages">
+  <br><br>
+  <img width="700" src="https://streak-stats.demolab.com?user=levittc17&theme=github-dark&hide_border=true&background=00000000&ring=8b6cef&fire=8b6cef&currStreakLabel=8b6cef" alt="GitHub contribution streak">
+  <br><br>
+  <img src="https://ghchart.rshah.org/6e40c9/levittc17" alt="GitHub contribution graph">
 </div>
+
+---
+
+### `~/featured`
+
+| REPOSITORY | WHAT IT SHOWS |
+|:---|:---|
+| [Booking-System-Client](https://github.com/LevittC17/Booking-System-Client) | JavaScript · booking experience |
+| [alx-backend-javascript](https://github.com/LevittC17/alx-backend-javascript) | JavaScript · backend practice |
+| [alx-backend-python](https://github.com/LevittC17/alx-backend-python) | Python · backend practice |
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=levittc17&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&card_width=700" alt="GitHub Streak"/>
+
+<a href="https://github.com/LevittC17">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/david-karanja-205813167/">LinkedIn</a>
+
+<sub>Thanks for stopping by.</sub>
+
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/6e40c9/levittc17" width="95%" alt="Contribution Graph"/>
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%"/>
